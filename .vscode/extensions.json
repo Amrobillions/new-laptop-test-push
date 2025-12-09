@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "github.vscode-pull-request-github",
+    "github.copilot",
+    "eamodio.gitlens",
+    "github.vscode-github-actions"
+  ]
+}
+

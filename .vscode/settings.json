@@ -1,0 +1,11 @@
+{
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "git.autofetch": true,
+  "git.autoRepositoryDetection": true,
+  "github.gitAuthentication": true,
+  "git.allowForcePush": false,
+  "git.suggestSmartCommit": true,
+  "git.postCommitCommand": "push"
+}
+
